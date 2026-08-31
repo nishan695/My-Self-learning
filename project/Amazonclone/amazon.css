@@ -150,6 +150,7 @@ span{
 .shop-section
 {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-evenly;
   background-color: #007185;
 
@@ -160,4 +161,63 @@ span{
     height: 400px;
     width: 23%;
     background-color: white;
+    padding: 20px 0px 15px;
+}
+.box-img
+{
+    height: 300px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    
+
+}
+
+.box-contain
+{
+    color: #007185;
+
+}
+/** footer **/
+.foot-panel1{
+    background-color: #374753;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+ul{
+    margin-top: 10px;
+}
+.ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+.foot-panel3
+{
+    background-color: #222f3d;
+    color: white;
+    border: 0.5px solid white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo {
+    background-image: url("amazon.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
 }
