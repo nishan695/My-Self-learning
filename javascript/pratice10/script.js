@@ -1,0 +1,10 @@
+let newbtn = document.createElement("button");
+newbtn.innerText="clicl me!";
+
+newbtn.style.color = "white";
+newbtn.style.backgroundColor="red";
+
+document.querySelector("body").prepend(newbtn);
+
+let para = document.querySelector("p");
+
